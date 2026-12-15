@@ -13,8 +13,8 @@ clioDoc.pdf: clioDoc.tex clio.tex
 clio.tex: ../clio.org
 	bash ../scripts/org2nw ../clio.org | awk -f ../scripts/preWeave.awk | noweave -n -x > clio.tex
 publish: clioDoc.pdf
-	if [ -d ~/WinHome/nextCloud/ ]; then \
-		cp clioDoc.pdf ~/WinHome/nextCloud/docs/; \
+	if [ -d ~/WinHome/Nextcloud/ ]; then \
+		cp clioDoc.pdf ~/WinHome/Nextcloud/docs/; \
 	fi
 clean:
 	rm -f clio.tex *.pdf *.aux *.bbl *.blg *.dvi *.log *.toc 
